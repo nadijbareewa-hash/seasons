@@ -1,0 +1,111 @@
+
+h1{ 
+    background-color: rgb(102, 255, 0);
+    color: rgb(0, 121, 26);
+    padding: 25px; ;
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Times New Roman', Times, serif, 'Trebuchet MS', sans-serif;
+    font-size: auto;
+}
+p{
+    background: linear-gradient(rgb(0, 255, 170),rgb(0, 255, 242));
+    color: rgb(47, 189, 59);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: fit-content;
+    margin-left: 40%;
+    font-size: auto
+}
+div{
+    background: linear-gradient(rgb(255, 156, 75),rgb(184, 40, 35));
+    color: rgb(255, 234, 43);
+    width:fit-content ;
+    font-size: larger;
+    
+}
+table{
+    padding: 20px;
+    border: 25px ridge rgb(141, 63, 172);
+    margin-left: 80%;
+    border-spacing: 15px;
+    margin-top: -50;
+    /* border-collapse: collapse; */
+}
+td{
+    padding: 15px;
+    border: 20px solid rgb(30, 199, 120);
+    border-radius: 50%;
+}
+caption{
+    color: rgb(14, 175, 22);
+    background-color: rgb(75, 34, 34);
+    padding: 10%;
+    width: fit-content;
+    margin-left: 18%;
+    font-size: larger;
+}
+td :hover {
+    background-color: rgb(42, 110, 212);
+}
+ section{
+    background-color: rgb(252, 134, 0);
+    font-size: larger;
+    width: fit-content;
+ }
+ #links {
+    padding: 20px 20% ;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(rgb(83, 178, 255)rgb(168, 67, 118));
+    flex-direction: column;
+ }
+a{
+    padding: 20px 20%;
+    background-color: rgb(255, 251, 0);
+    color: rgb(245, 183, 12);
+    text-decoration: none;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+a :hover {
+    transform: scale(1.1);
+}
+#gal img{
+    width: 21%;
+    height: 500px;
+    object-fit: cover;
+    border: 15px groove rgb(0, 225, 255);
+}
+#gal{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+    background-color: rgb(0, 255, 106);
+}
+#gap img :hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: all 1s;
+}
+#film {
+    padding: 50px;
+    text-align: center;
+    background-color: rgb(247, 242, 242);
+}
+video {
+    outline: 25px dashed rgb(251, 253, 138) ;
+    animation: border_anim 3s infinite alternate
+}
+@keyframes border_anim{
+    from{outline-width:25px ;}
+    to{outline-width: 5px;}
+}
+#test {
+    padding: 20px;
+    border: 25px ridge rgb(5, 110, 37);
+    margin-left: 15%;
+    border-spacing: 15px;
+    margin-top: -50;
+    /* border-collapse: collapse; */
+}

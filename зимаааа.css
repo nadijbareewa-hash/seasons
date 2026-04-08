@@ -1,0 +1,138 @@
+h1{
+    background-color: rgb(65, 101, 219);
+    color: rgb(0, 0, 0);
+    padding: 25px; ;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(rgb(248, 240, 240),rgb(12, 105, 158));
+}
+p{
+    background-color: rgb(50, 224, 230);
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: fit-content;
+    margin-left: 20%;
+    font-size: 25px;
+    padding: 40px;
+    background: linear-gradient(rgb(51, 61, 202),rgb(232, 235, 232));
+}
+div{
+    background-color: rgb(175, 255, 235);
+    color: rgb(255, 255, 255);
+width:fit-content ;
+margin-left: 20%;
+font-size: 20px;
+
+}
+table{
+    padding: 20px;
+    border: 25px ridge rgb(41, 188, 207) ;
+    margin-bottom: 30%;
+    margin-left: 20%;
+    margin-top: 50px;
+    /* border-collapse: collapse; */
+    background: linear-gradient(rgb(94, 15, 221),rgb(5, 170, 170));
+   
+
+
+}
+td{
+    padding: 10px;
+    border: 15px solid rgb(99, 117, 218); 
+    border-radius: 50%;
+    transition: all 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+    color: rgb(15, 16, 17);
+    
+
+}
+caption{
+    background-color: rgb(75, 162, 233);
+    color: rgb(223, 211, 211);
+    padding: 40px; ;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+}
+td:hover{
+    background-color: rgb(132, 240, 132);
+
+}
+section{
+    background-color: rgb(29, 160, 247);
+    color: rgb(56, 156, 187);
+    padding: 25px; ;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    
+    
+
+}
+#links{
+    padding: 100px 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(rgb(76, 119, 236),rgb(29, 192, 221));
+    flex-direction: column;
+}
+a{
+    padding: 20px 20% ;
+    background-color: rgb(50, 188, 206);
+    color: rgb(250, 252, 252);
+    text-decoration: none;
+    font-size: 20px;
+}
+a:hover{
+    background-color: rgb(24, 12, 136);
+    transform: scale(2.1);
+    transition: all 1s;
+}
+#gal img{
+    width: 21%;
+    height: 500px;
+    transition: all 1s;
+    object-fit: cover;
+    border: 15px groove rgb(18, 144, 202)
+    
+
+
+}
+#gal{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 100px;
+    background-color: rgb(42, 136, 212);
+    
+}
+#gal img:hover{
+transform: scale(1.1);
+cursor: pointer;
+}
+#film{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    background-color: rgb(166, 81, 199);
+    background: linear-gradient(rgb(95, 71, 226), rgb(16, 103, 173));
+    
+}
+video{
+    outline: 25px dashed rgb(243, 248, 168);
+    animation: border_anim 35 infinite alternate;
+}
+@keyframes border_anim { 
+    from{outline-width:25px;}
+    to{outline-width: 5px;}
+}
+iframe{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px;
+    background-color: rgb(26, 20, 85);
+    background: linear-gradient( rgb(67, 54, 255),rgb(155, 162, 255));
+    outline: 25px dashed rgb(243, 248, 168);
+    animation: border_anim 35 infinite alternate;
+}
